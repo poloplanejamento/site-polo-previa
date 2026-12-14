@@ -7,7 +7,7 @@
 ## Empresa
 - POLO: Polo Planejamento, fundada em 2015.
 - TC Urbes: atua desde 2007; integrada à POLO.
-- Projetos no portfólio do site: 136, em 16 estados (AC, BA, CE, DF, ES, GO, MG, MS, PI, PR, RJ, RO, RS, SC, SE, SP).
+- Projetos no portfólio do site: 24, em 6 estados (BA, CE, MG, RS, SC, SP).
 - Contato: contato@poloplanejamento.com
 - Site: https://poloplanejamento.com/
 
@@ -27,10 +27,10 @@
 ## Projetos em destaque
 - [Plano e projeto para implantação do Sistema de Transporte Público Coletivo do Município de Vargem Grande Paulista (Tarifa Zero)](https://poloplanejamento.com/projetos/plano-e-projeto-para-implantacao-do-sistema-de-transporte-publico-coletivo-do-municipio-de-vargem-grande-paulista-tarifa-zero/): Prefeitura Municipal de Vargem Grande Paulista · Vargem Grande Paulista, SP · 2019
 - [Plano Diretor Cicloviário e de Mobilidade Ativa de Suzano](https://poloplanejamento.com/projetos/plano-diretor-cicloviario-e-de-mobilidade-ativa-de-suzano/): Prefeitura Municipal de Suzano · Suzano, SP · 2023
-- [Plano para Mobilidade Segura e Inclusiva de Santo André - PMSI](https://poloplanejamento.com/projetos/plano-para-mobilidade-segura-e-inclusiva-de-santo-andre-pmsi/): Prefeitura Municipal de Santo André e Banco Interamericano de Desenvolvimento - BID · Santo André, SP · 2023
+- [Programa de Mobilidade Urbana Sustentável de Santo André/SP](https://poloplanejamento.com/projetos/programa-de-mobilidade-urbana-sustentavel-de-santo-andre-sp/): Prefeitura Municipal de Santo André/SP · Santo André, SP · 2024
 - [Estruturação da concessão das Linhas 10 e 14 da CPTM](https://poloplanejamento.com/projetos/estruturacao-da-concessao-das-linhas-10-e-14-da-cptm/): International Finance Corporation (IFC) /CPP-SP · Região Metropolitana de São Paulo, SP · 2025
-- [Projeto de sistema viário para o loteamento Ecovalley](https://poloplanejamento.com/projetos/projeto-de-sistema-viario-para-o-loteamento-ecovalley/): Ecovalley · Sarandi, PR · 2013
-- [Plano e Projeto Urbano para o empreendimento Bairro da Gente, em Limeira](https://poloplanejamento.com/projetos/plano-e-projeto-urbano-para-o-empreendimento-bairro-da-gente-em-limeira/): Bairro da Gente · Limeira, SP · 2016
+- [Assessoria técnica à concessão da Rodovia Transbrasiliana (BR-153/SP)](https://poloplanejamento.com/projetos/assessoria-tecnica-a-concessao-da-rodovia-transbrasiliana-br-153-sp/): Triunfo Transbrasiliana (Concessionária de Rodovia) · 2025
+- [Bairro da Gente — plano urbano, terminal intermodal e parque sustentável](https://poloplanejamento.com/projetos/bairro-da-gente-plano-urbano-terminal-intermodal-e-parque-sustentavel/): Bairro da Gente Empreendimentos e Participações Ltda. · Limeira, SP · 2016
 
 ## Prêmios e reconhecimentos de projetos
 - International Planning Excellence Award – Latin American Countries (American Planning Association, 2020): [Plano e projeto para implantação do Sistema de Transporte Público Coletivo do Município de Vargem Grande Paulista (Tarifa Zero)](https://poloplanejamento.com/projetos/plano-e-projeto-para-implantacao-do-sistema-de-transporte-publico-coletivo-do-municipio-de-vargem-grande-paulista-tarifa-zero/)
